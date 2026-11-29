@@ -1,9 +1,9 @@
 {
-  "version": 1793411568,
-  "sha256": "97139b808ed709dabcb424d4cb55d1cce9f67e6954c2effeafe26a72e77a8f4c",
-  "rules_version": 1793411568,
-  "rules_sha256": "97139b808ed709dabcb424d4cb55d1cce9f67e6954c2effeafe26a72e77a8f4c",
-  "rules_count": 154592,
+  "version": 1795958453,
+  "sha256": "bb8796792008b6f4394a8713999d2f38736fae5ff0ffee19d80ae168ea1167df",
+  "rules_version": 1795958453,
+  "rules_sha256": "bb8796792008b6f4394a8713999d2f38736fae5ff0ffee19d80ae168ea1167df",
+  "rules_count": 161278,
   "scriptlets_version": 1792176278,
   "scriptlets_sha256": "03b347ce1f50984e9256b067b7b280c729daca8d71735ab25f2ee43864c9a447"
 }
